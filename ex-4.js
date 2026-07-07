@@ -7,7 +7,7 @@ const todos = [
 ];
 
 function getCompletedTodo(todos) {
-  return todos.filter((todos) => todos.completed === true);
+  return todos.filter((todos) => todos.completed);
 }
 
 let result = getCompletedTodo(todos);
